@@ -14,7 +14,7 @@ The configuration allows to specify following parameters :
 * **_Sender settle mode_** : it specifies the sender settle mode with following possibile values _unsettled_, _settled_ and _mixed_ as described by the AMQP 1.0 specification;
 * **_Receiver settle mode_** : it specifies the receiver settle mode with following possibile values _first_ and _second_ as described by the AMQP 1.0 specification;
 * **_Durable_** : it specifies what state of the terminus will be retained durably: the state of durable messages (_unsettled_state_ value), only existence and configuration of the terminus (_configuration_ value), or no state at all (_none_ value);
-* **_Expiry policy_** : expiry policy of the target (see AMQP 1.0 specification for more information);
+* **_Expiry policy_** : expiry policy of the source (see AMQP 1.0 specification for more information);
 * **_Name_** : name used to identify the node inside the Node-RED flow;
 
 [[images/amqp_receiver_node.png]]
