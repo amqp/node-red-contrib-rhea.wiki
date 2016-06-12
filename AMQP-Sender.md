@@ -4,6 +4,8 @@
 
 This is node is useful in order to create an AMQP sender for connecting to an AMQP container (i.e. broker, AMQP server, AMQP router, ...) and start to send messages.
 
+## Configuration
+
 The configuration allows to specify following parameters :
 
 * **_Endpoint_** : the AMQP endpoint configuration node which specifies the AMQP container to connect with this sender;
@@ -17,3 +19,10 @@ The configuration allows to specify following parameters :
 * **_Name_** : name used to identify the node inside the Node-RED flow;
 
 [[images/amqp_sender_node.png]]
+
+## Input/Output
+
+This node provides following input and output :
+
+* **_input_** : a "Node-RED" message with _msg.payload = <AMQP message>_ with a JSON format containing body and optional header, properties, application_properties and so on. This is the message to send;
+* **_output_** : a "Node-RED" message with _msg.delivery = <AMQP delivery>_ with a JSON format containing information about delivery on sent message (i.e. "tag"). The other field is _msg.deliveryStatus = <AMQP delivery status>_ with accepted, rejected, released and modified as possible values;
