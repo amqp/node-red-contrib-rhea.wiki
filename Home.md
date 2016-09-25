@@ -7,3 +7,5 @@ Reference
 * [AMQP Endpoint](https://github.com/ppatierno/rhea-node/wiki/AMQP-Endpoint)
 * [AMQP Receiver](https://github.com/ppatierno/rhea-node/wiki/AMQP-Receiver)
 * [AMQP Sender](https://github.com/ppatierno/rhea-node/wiki/AMQP-Sender)
+* [AMQP Requester](https://github.com/ppatierno/rhea-node/wiki/AMQP-Requester)
+* [AMQP Responder](https://github.com/ppatierno/rhea-node/wiki/AMQP-Responder)
