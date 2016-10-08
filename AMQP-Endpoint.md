@@ -10,6 +10,8 @@ The informatio to provide are :
 * **_Username_** : username for using SASL authentication
 * **_Password_** : password for using SASL authentication
 
+[[images/amqp_endpoint_node.png]]
+
 As defined by the used Rhea library, the default SASL behaviour is as follows. If the username and password are both specified, PLAIN will be used. If only a username is specified, ANONYMOUS will be used. If neither is specified, no SASl layer will be used.
 
-[[images/amqp_endpoint_node.png]]
+This configuration node defines the AMQP connection and related session that is used to connect to the remote container. All the other provided nodes can use the same endpoint node in order to have their links living in the same connection.
